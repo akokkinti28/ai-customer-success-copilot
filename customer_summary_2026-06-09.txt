@@ -1,0 +1,52 @@
+### 1. Executive Summary
+Pingu is exploring AI Guided Shopping and is focused on proving ROI to gain executive buy-in. They have requested a pilot plan to be developed within the next two weeks to facilitate this objective.
+
+### 2. Customer Goals
+- Prove ROI for AI Guided Shopping.
+- Obtain executive buy-in.
+- Create a pilot plan in the next two weeks.
+
+### 3. Risks
+- Lack of executive buy-in could hinder project progression.
+- Difficulty in measuring and demonstrating ROI might impact the pilot's success.
+
+### 4. Recommended Next Actions
+1. Develop and present the pilot plan within the requested two-week timeframe.
+2. Assist Pingu in outlining key performance metrics to track ROI.
+3. Schedule a meeting with executives to discuss the potential benefits and impacts of AI Guided Shopping.
+
+### 5. Follow-up Email
+Subject: Next Steps for AI Guided Shopping Pilot
+
+Dear Pingu Team,
+
+Thank you for your time during our recent meeting. We understand your objectives regarding AI Guided Shopping and the need to demonstrate ROI for executive buy-in.
+
+As discussed, we will prepare a pilot plan within the next two weeks and outline key performance metrics to monitor success. We recommend scheduling a follow-up meeting with your executives to highlight the benefits of our solution.
+
+Please let us know your availability for the follow-up meeting, and feel free to reach out if there are any additional points you'd like to discuss.
+
+Looking forward to our collaboration!
+
+Best regards,  
+[Your Name]  
+[Your Position]  
+[Your Contact Information]
+
+### 6. Customer Health Score (0-100)
+- **Health Score:** 70
+- **Explanation:** Pingu shows a proactive approach by seeking a pilot plan quickly and understanding the importance of ROI and executive buy-in. However, the potential for risks related to these factors places them at a moderate health score.
+
+### 7. 30/60/90 Day Success Plan
+
+**30 Days:**
+- Finalize and present the pilot plan to Pingu.
+- Identify key performance metrics to track throughout the pilot.
+
+**60 Days:**
+- Initiate the pilot phase and start collecting data to measure ROI.
+- Schedule regular check-ins to assess progress and address any concerns.
+
+**90 Days:**
+- Analyze pilot results and prepare a comprehensive report demonstrating ROI.
+- Present findings to Pingu's executives to secure buy-in for broader implementation.
