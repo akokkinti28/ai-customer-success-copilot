@@ -23,7 +23,7 @@ def get_customer_notes():
 
     return customer_notes
 
-customer_notes = get_customer_notes()
+
 
 
 
@@ -51,7 +51,7 @@ def generate_summary(notes):
             7.30/60/90 Day Success Plan
 
             Meeting Notes:
-            {customer_notes}
+            {notes}
             """
 
     response = client.responses.create(
@@ -63,7 +63,7 @@ def generate_summary(notes):
 
 
 
-output=generate_summary(customer_notes)
+
 
 def save_summary(output):
 
@@ -74,5 +74,9 @@ def save_summary(output):
         file.write(output)
 
     print(f"Summary saved to {filename}")
+
+customer_notes = get_customer_notes()
+
+output=generate_summary(customer_notes)
 
 save_summary(output)
