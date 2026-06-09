@@ -2,6 +2,18 @@
 
 A Python-based AI assistant that helps Customer Success teams analyze customer meeting notes and generate actionable insights.
 
+#Architecture
+
+User Input
+      ↓
+Python Application
+      ↓
+OpenAI API
+      ↓
+Structured Analysis
+      ↓
+Text File Output
+
 ## Features
 
 - Executive Summary
