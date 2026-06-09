@@ -2,7 +2,7 @@
 
 A Python-based AI assistant that helps Customer Success teams analyze customer meeting notes and generate actionable insights.
 
-#Architecture
+# Architecture
 
 User Input
       ↓
